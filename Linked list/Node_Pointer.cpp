@@ -16,6 +16,7 @@ void print(Node* head){
         temp = temp->next;
     }
     cout<<endl;
+}
     
 // for reverse printing..
 void printRec(Node*head){
