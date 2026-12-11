@@ -46,4 +46,3 @@ int main(){
     print(q); // 20 30 40
     pushAtIdx(1,50,q);
     print(q); // 20 50 30 40
-}
